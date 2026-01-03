@@ -30,6 +30,16 @@ c:\blog
 ├─docs                     # 技术文档、论文等
 └─页面整体设计.md / README.md 等
 ```
+管理员：用户名 `admin`，初始密码 `123456`
+当前仓库下的启动命令（PowerShell）：
+
+后端：
+cd c:\blog\backend
+java -cp "target/classes;target/BOOT-INF/lib/*" com.example.blog.BlogApplication
+前端（开发模式）：
+cd c:\blog\frontend
+npm run dev -- --host    # 默认端口 5173
+确保 Java 17、MySQL 已就绪。
 
 ## 功能概览
 - 博客：文章列表、详情、发布/编辑/删除（管理员），Markdown 渲染，封面上传。

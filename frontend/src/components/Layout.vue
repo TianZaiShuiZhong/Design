@@ -7,7 +7,7 @@
           <el-avatar :size="100" :src="avatarUrl" class="avatar" @click="store.isAdmin ? showAvatarDialog = true : null" />
           <div v-if="store.isAdmin" class="edit-avatar-hint" @click="showAvatarDialog = true"><el-icon><Edit /></el-icon></div>
         </div>
-        <h2 class="name">郑晓辉</h2>
+        <h2 class="name">ZXH</h2>
         <p class="bio">前端开发 / 摄影爱好者</p>
         <div class="info">
           <p>城市: 广州</p>
